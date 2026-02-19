@@ -1,0 +1,10 @@
+local InfiniteJumpEnabled = true
+game: GetService("UserInputService"). JumpRe
+quest:connect(function()
+if InfiniteJumpEnabled then
+
+game: GetService"Players". LocalPlayer. Chara
+cter: FindFirstChildOfClass'Humanoid': Chang
+eState("Jumping")
+end)
+end
